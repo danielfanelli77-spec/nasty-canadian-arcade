@@ -10,7 +10,3 @@ Step behind **Canadian Santa's** (or **Canadian Mrs. Claus's**) hockey stick on 
 - **4 Lake Ontario Levels:** `Dusk (Rookie)`, `Aurora (Pro)`, `Blizzard (All-Star)`, and `Unexpected Heat Wave (Tropical)`—complete with beach swimwear outfits for Santa, Mrs. Claus, and the elves.
 - **Mobile & Desktop Ready:** Single self-contained HTML5 file (`index.html`) with touch drag, mouse drag, and keyboard (`Arrows` + `Spacebar`) controls, synthesized Web Audio SFX, and Google Analytics (`G-G6KJ9ZMZF4`) built in.
 
-## Quick Deploy to GitHub Pages
-1. Replace your repository's existing `index.html` with the new `index.html` in this package.
-2. Replace `README.md` with this file and commit to `main`.
-3. GitHub Pages will automatically publish the updated arcade game within 1–2 minutes.
